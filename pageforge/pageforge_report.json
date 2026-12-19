@@ -1,0 +1,418 @@
+{
+  "paging": [
+    {
+      "algorithm": "FIFO",
+      "frames": 3,
+      "total_references": 13,
+      "page_faults": 10,
+      "page_hits": 3,
+      "hit_ratio": 23.08,
+      "history": [
+        {
+          "page": 7,
+          "hit": false,
+          "frames": [
+            7
+          ]
+        },
+        {
+          "page": 0,
+          "hit": false,
+          "frames": [
+            7,
+            0
+          ]
+        },
+        {
+          "page": 1,
+          "hit": false,
+          "frames": [
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 2,
+          "hit": false,
+          "frames": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 0,
+          "hit": true,
+          "frames": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 3,
+          "hit": false,
+          "frames": [
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "page": 0,
+          "hit": false,
+          "frames": [
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "page": 4,
+          "hit": false,
+          "frames": [
+            4,
+            3,
+            0
+          ]
+        },
+        {
+          "page": 2,
+          "hit": false,
+          "frames": [
+            4,
+            2,
+            0
+          ]
+        },
+        {
+          "page": 3,
+          "hit": false,
+          "frames": [
+            4,
+            2,
+            3
+          ]
+        },
+        {
+          "page": 0,
+          "hit": false,
+          "frames": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "page": 3,
+          "hit": true,
+          "frames": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "page": 2,
+          "hit": true,
+          "frames": [
+            0,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "algorithm": "LRU",
+      "frames": 3,
+      "total_references": 13,
+      "page_faults": 9,
+      "page_hits": 4,
+      "hit_ratio": 30.77,
+      "history": [
+        {
+          "page": 7,
+          "hit": false,
+          "frames": [
+            7
+          ]
+        },
+        {
+          "page": 0,
+          "hit": false,
+          "frames": [
+            7,
+            0
+          ]
+        },
+        {
+          "page": 1,
+          "hit": false,
+          "frames": [
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 2,
+          "hit": false,
+          "frames": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 0,
+          "hit": true,
+          "frames": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 3,
+          "hit": false,
+          "frames": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "page": 0,
+          "hit": true,
+          "frames": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "page": 4,
+          "hit": false,
+          "frames": [
+            4,
+            0,
+            3
+          ]
+        },
+        {
+          "page": 2,
+          "hit": false,
+          "frames": [
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "page": 3,
+          "hit": false,
+          "frames": [
+            4,
+            3,
+            2
+          ]
+        },
+        {
+          "page": 0,
+          "hit": false,
+          "frames": [
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "page": 3,
+          "hit": true,
+          "frames": [
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "page": 2,
+          "hit": true,
+          "frames": [
+            0,
+            3,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "algorithm": "Optimal",
+      "frames": 3,
+      "total_references": 13,
+      "page_faults": 7,
+      "page_hits": 6,
+      "hit_ratio": 46.15,
+      "history": [
+        {
+          "page": 7,
+          "hit": false,
+          "frames": [
+            7
+          ]
+        },
+        {
+          "page": 0,
+          "hit": false,
+          "frames": [
+            7,
+            0
+          ]
+        },
+        {
+          "page": 1,
+          "hit": false,
+          "frames": [
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 2,
+          "hit": false,
+          "frames": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 0,
+          "hit": true,
+          "frames": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "page": 3,
+          "hit": false,
+          "frames": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "page": 0,
+          "hit": true,
+          "frames": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "page": 4,
+          "hit": false,
+          "frames": [
+            2,
+            4,
+            3
+          ]
+        },
+        {
+          "page": 2,
+          "hit": true,
+          "frames": [
+            2,
+            4,
+            3
+          ]
+        },
+        {
+          "page": 3,
+          "hit": true,
+          "frames": [
+            2,
+            4,
+            3
+          ]
+        },
+        {
+          "page": 0,
+          "hit": false,
+          "frames": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "page": 3,
+          "hit": true,
+          "frames": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "page": 2,
+          "hit": true,
+          "frames": [
+            2,
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "banker": {
+    "safe": true,
+    "safe_sequence": [
+      "P1",
+      "P3",
+      "P4",
+      "P0",
+      "P2"
+    ],
+    "need_matrix": [
+      [
+        7,
+        4,
+        3
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        4,
+        3,
+        1
+      ]
+    ],
+    "final_work": [
+      10,
+      5,
+      7
+    ]
+  }
+}
